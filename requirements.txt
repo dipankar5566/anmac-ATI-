@@ -1,0 +1,32 @@
+# --- GUI ---
+# Version floor set by Python 3.13 compatibility (PySide6 added 3.13 support in 6.8+).
+PySide6>=6.8.2                 # Qt desktop GUI toolkit (dashboard, tables, charts host, dark/light themes)
+
+# --- AI ---
+openai>=1.51.2                 # OpenAI API client for query expansion, company summaries, decision-maker ranking
+
+# --- Search / content connectors ---
+tavily-python>=0.5.0            # Tavily search + content-extraction API (primary lead-discovery connector)
+requests>=2.32.3                # Sync HTTP for Google Places (optional connector) and misc calls
+
+# --- Telegram companion bot ---
+python-telegram-bot>=21.6       # Async Telegram bot framework for remote search + alerts
+
+# --- Secrets / security ---
+keyring>=25.4.1                 # OS-native secure credential storage (Windows Credential Locker on Windows)
+cryptography>=43.0.1             # Fernet-based fallback secrets store when no OS keyring backend is available
+
+# --- Data quality ---
+dnspython>=2.6.1                 # MX record lookups for email verification (no SMTP handshake, never sends mail)
+email-validator>=2.2.0           # RFC-compliant email syntax validation
+rapidfuzz>=3.9.7                  # Fuzzy string matching used for company-name dedup/merge
+tldextract>=5.1.2                 # Accurate registrable-domain extraction (dedup key + rate-limit key)
+phonenumbers>=8.13.0             # Parse/normalize international phone + WhatsApp numbers to E.164
+
+# --- Data / export ---
+pydantic>=2.9.2                   # Structured validation for AI JSON responses and settings models
+openpyxl>=3.1.5                   # Excel (.xlsx) export
+matplotlib>=3.9.2                 # Charts embedded in the dashboard via FigureCanvasQTAgg
+
+# --- Reliability ---
+tenacity>=9.0.0                   # Retry/backoff for connector and AI calls

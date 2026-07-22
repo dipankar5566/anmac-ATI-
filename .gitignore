@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# ATI runtime data (created at first launch, never committed)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+config.json
+secrets.enc
+logs/
+
+# Local API keys pasted directly into a .env file (see .env.example) - never commit real keys
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

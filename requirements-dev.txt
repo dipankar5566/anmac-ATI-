@@ -1,0 +1,8 @@
+-r requirements.txt
+
+pytest>=8.3.3
+pytest-mock>=3.14.0
+pytest-asyncio>=0.24.0
+responses>=0.25.3          # mock requests-based HTTP calls (Google Places connector tests)
+freezegun>=1.5.1           # mock time for cache TTL tests
+pyinstaller>=6.11.0        # Windows .exe packaging (floor set by Python 3.13 support)
